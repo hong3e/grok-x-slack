@@ -48,8 +48,8 @@ pip install -r requirements.txt
 # xAI Grok API 키 입력 (https://console.x.ai/ 에서 발급 가능)
 XAI_API_KEY=xai-your-api-key-here
 
-# Grok 모델명 (x.ai의 Responses API를 지원하는 최신 모델 설정, 예: grok-2)
-XAI_MODEL=grok-2
+# Grok 모델명 (x.ai의 Responses API를 지원하는 최신 모델 설정, 예: grok-latest)
+XAI_MODEL=grok-latest
 
 # 이메일 발송 설정 (Gmail SMTP 사용)
 GMAIL_USER=your-email@gmail.com
@@ -140,7 +140,7 @@ GitHub 저장소에 올려두면 매일 깃허브 서버에서 자동으로 실�
              GMAIL_USER: ${{ secrets.GMAIL_USER }}
              GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
              RECEIVER_EMAIL: ${{ secrets.RECEIVER_EMAIL }}
-             XAI_MODEL: grok-2
+             XAI_MODEL: grok-latest
              NON_INTERACTIVE: true
            run: |
              python main.py
